@@ -1,0 +1,21 @@
+# 모델 체크포인트 - 용량이 커서 별도 관리 (필요 시 Git LFS 또는 외부 저장소 사용)
+*.pth
+*.pt
+
+# 등록된 사용자 생체정보 (Enrollment DB) - 커밋 금지
+enroll_db.pkl
+
+# 원본/전처리 데이터
+data/
+
+# Visual Studio 캐시
+.vs/
+__pycache__/
+*.pyc
+
+# Jupyter 체크포인트
+.ipynb_checkpoints/
+
+# OS 임시파일
+.DS_Store
+Thumbs.db
